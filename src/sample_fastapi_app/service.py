@@ -1,4 +1,5 @@
 from typing import List
+
 from sample_fastapi_app.models import Todo
 from sample_fastapi_app.schemas import TodoCreate
 
